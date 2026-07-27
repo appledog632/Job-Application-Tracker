@@ -1,0 +1,11 @@
+.env
+.env.local
+venv/
+env/
+__pycache__/
+*.pyc
+output_cover_letter.md
+.DS_Store
+.vscode/
+*.egg-info/
+.streamlit/secrets.toml
